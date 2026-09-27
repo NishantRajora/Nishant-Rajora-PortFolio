@@ -88,7 +88,7 @@
                 <dl class="hero-stats">
                     <div class="stat">
                         <dt class="stat-label">Projects shipped</dt>
-                        <dd class="stat-num"><span data-target="12">0</span>+</dd>
+                        <dd class="stat-num"><span data-target="17">0</span>+</dd>
                     </div>
                     <div class="stat">
                         <dt class="stat-label">Domains covered</dt>
@@ -156,137 +156,257 @@
             <h2 class="section-title">Projects &amp; research</h2>
         </div>
 
+        <!-- Category Filter Controls -->
+        <div class="project-filters reveal" role="tablist" aria-label="Project category filter">
+            <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">
+                <span class="filter-label">All</span>
+                <span class="filter-count">17</span>
+            </button>
+            <button class="filter-btn" data-filter="ai-agents" role="tab" aria-selected="false">
+                <span class="filter-label">AI &amp; Deep Learning</span>
+                <span class="filter-count">5</span>
+            </button>
+            <button class="filter-btn" data-filter="ml-analytics" role="tab" aria-selected="false">
+                <span class="filter-label">ML &amp; Analytics</span>
+                <span class="filter-count">5</span>
+            </button>
+            <button class="filter-btn" data-filter="systems-tools" role="tab" aria-selected="false">
+                <span class="filter-label">Systems &amp; Developer Tools</span>
+                <span class="filter-count">5</span>
+            </button>
+            <button class="filter-btn" data-filter="bi-data" role="tab" aria-selected="false">
+                <span class="filter-label">Business Intelligence &amp; Data</span>
+                <span class="filter-count">2</span>
+            </button>
+        </div>
+
         <div class="projects-grid">
 
-            <article class="project-card reveal">
-                <div class="project-tag">AI research</div>
-                <h3><a href="https://github.com/NishantRajora/machine-learning-crop-yield-drivers" target="_blank"
-                        rel="noopener noreferrer">Machine Learning Crop Yield Drivers</a></h3>
-                <p>Explainable AI system using XGBoost and SHAP analysis to surface the
-                    features that actually drive agricultural yield.</p>
+            <!-- 01: Internal Service Agent -->
+            <article class="project-card reveal" data-category="ai-agents">
+                <span class="project-tag">Agentic AI / Systems</span>
+                <h3><a href="https://github.com/NishantRajora/Internal-Service-Agent" target="_blank"
+                        rel="noopener noreferrer">Internal Service Agent</a></h3>
+                <p>Autonomous Agentic AI IT Support system that understands employee incidents, retrieves company
+                    policies via RAG, resolves routine tier-1 requests, escalates complex cases, and maintains complete
+                    audit trails.</p>
                 <div class="tech-stack">
-                    <span>Python</span><span>XGBoost</span><span>SHAP</span><span>Scikit-Learn</span>
+                    <span>Python</span><span>Agentic AI</span><span>RAG</span><span>FastAPI</span><span>Audit
+                        Logging</span><span>LLM</span>
                 </div>
             </article>
 
-            <article class="project-card reveal">
-                <div class="project-tag">Environmental intelligence</div>
-                <h3><a href="https://github.com/NishantRajora/AQI-prediction-india-ml" target="_blank"
-                        rel="noopener noreferrer">AQI Prediction India</a></h3>
-                <p>Time-series forecasting of air quality using Random Forest and
-                    XGBoost, deployed as a Streamlit app.</p>
-                <div class="tech-stack">
-                    <span>ML</span><span>Docker</span><span>Streamlit</span><span>Forecasting</span>
-                </div>
-            </article>
-
-            <article class="project-card reveal">
-                <div class="project-tag">Systems engineering</div>
-                <h3><a href="https://github.com/NishantRajora/FileWave-File-Server" target="_blank"
-                        rel="noopener noreferrer">FileWave Pro</a></h3>
-                <p>Lightweight LAN file server with drag-drop uploads, live previews
-                    and a clean desktop UI.</p>
-                <div class="tech-stack">
-                    <span>Python</span><span>Tkinter</span><span>HTTP Server</span><span>JS</span>
-                </div>
-            </article>
-
-            <article class="project-card reveal">
-                <div class="project-tag">Business intelligence</div>
-                <h3><a href="https://github.com/NishantRajora/Amazon-Sales-2025-Dashboard-Tableau-" target="_blank"
-                        rel="noopener noreferrer">Amazon Sales 2025 Dashboard</a></h3>
-                <p>Executive analytics dashboard built in Tableau for KPI tracking,
-                    revenue insight and customer behavior analysis.</p>
-                <div class="tech-stack">
-                    <span>Tableau</span><span>BI</span><span>KPI</span><span>Analytics</span>
-                </div>
-            </article>
-
-            <article class="project-card reveal">
-                <div class="project-tag">Predictive analytics</div>
-                <h3><a href="https://github.com/NishantRajora/KNIME-Powered-Caffeination-Wellness-Predictor"
-                        target="_blank" rel="noopener noreferrer">Caffeination Wellness Predictor</a></h3>
-                <p>KNIME workflow for behavioral segmentation using classification and
-                    regression modeling.</p>
-                <div class="tech-stack">
-                    <span>KNIME</span><span>Random Forest</span><span>K-Means</span><span>EDA</span>
-                </div>
-            </article>
-
-            <article class="project-card reveal">
-                <div class="project-tag">Cybersecurity analytics</div>
-                <h3><a href="https://github.com/NishantRajora/Analysing-OS-Kernel-Vulnerabilities-main" target="_blank"
-                        rel="noopener noreferrer">Analyzing OS Kernel Vulnerabilities</a></h3>
-                <p>Research-driven analysis of kernel CVEs — severity mapping and
-                    temporal patterns in security disclosures.</p>
-                <div class="tech-stack">
-                    <span>Cybersecurity</span><span>Pandas</span><span>EDA</span><span>Research</span>
-                </div>
-            </article>
-
-            <article class="project-card reveal">
-                <div class="project-tag">Demographics</div>
-                <h3><a href="https://github.com/NishantRajora/Societal-Trends-in-Aadhaar-Enrolment-and-Updates"
-                        target="_blank" rel="noopener noreferrer">Societal Trends in Identity Enrolment</a></h3>
-                <p>Time-series and geographic analysis of age-group dynamics and
-                    workload distribution in national identity systems.</p>
-                <div class="tech-stack">
-                    <span>Time-Series</span><span>Pandas</span><span>GeoViz</span><span>EDA</span>
-                </div>
-            </article>
-
-            <article class="project-card reveal">
-                <div class="project-tag">Generative AI / RAG</div>
-                <h3><a href="https://github.com/NishantRajora/YT---ChatBot" target="_blank" rel="noopener noreferrer">
-                        YouTube Transcript AI Assistant</a></h3>
-                <p>RAG system turning YouTube videos into searchable knowledge —
-                    FAISS retrieval with answers generated through local LLMs.</p>
-                <div class="tech-stack">
-                    <span>FastAPI</span><span>LangChain</span><span>Ollama</span><span>FAISS</span>
-                </div>
-            </article>
-
-            <article class="project-card reveal">
-                <div class="project-tag">Web application</div>
-                <h3><a href="https://github.com/NishantRajora/Course-Explorer" target="_blank"
-                        rel="noopener noreferrer">NCU Course Explorer</a></h3>
-                <p>A fast search tool for NCU's LMS courses by ID or name, linking
-                    straight through to official course pages.</p>
-                <div class="tech-stack">
-                    <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>CSV</span>
-                </div>
-            </article>
-
-            <article class="project-card reveal">
-                <div class="project-tag">AI browser / systems</div>
-                <h3><a href="https://github.com/NishantRajora/AI-Browser" target="_blank" rel="noopener noreferrer">
-                        MyBrowser</a></h3>
-                <p>A Chromium-based desktop browser built with PySide6 and
-                    QtWebEngine, with tabs, shortcuts and persistent profiles.</p>
-                <div class="tech-stack">
-                    <span>Python</span><span>PySide6</span><span>QtWebEngine</span>
-                </div>
-            </article>
-
-            <article class="project-card reveal">
-                <div class="project-tag">Deep learning / vision</div>
+            <!-- 02: Traffic Violation & Helmet Detection -->
+            <article class="project-card reveal" data-category="ai-agents">
+                <span class="project-tag">Computer Vision / Deep Learning</span>
                 <h3><a href="https://github.com/NishantRajora/Traffic-Violation-Detection-Deep-Learning" target="_blank"
                         rel="noopener noreferrer">Helmet &amp; Traffic Violation Detection</a></h3>
-                <p>YOLO11-based classifier distinguishing helmet and no-helmet
-                    riders — a baseline for automated traffic monitoring.</p>
+                <p>YOLO11n-based real-time deep learning vision pipeline for helmet vs. no-helmet rider detection,
+                    engineered as a foundation for intelligent urban traffic surveillance and automated compliance
+                    enforcement.</p>
                 <div class="tech-stack">
-                    <span>Python</span><span>YOLO11</span><span>Computer Vision</span>
+                    <span>Python</span><span>YOLO11</span><span>PyTorch</span><span>OpenCV</span><span>Deep
+                        Learning</span>
                 </div>
             </article>
 
-            <article class="project-card reveal">
-                <div class="project-tag">Generative AI / extension</div>
+            <!-- 03: BrowseMind AI Assistant -->
+            <article class="project-card reveal" data-category="ai-agents">
+                <span class="project-tag">Generative AI / Extension</span>
                 <h3><a href="https://github.com/NishantRajora/BrowseMind" target="_blank" rel="noopener noreferrer">
-                        BrowseMind</a></h3>
-                <p>A Manifest V3 browser extension that lets you select text on any
-                    page and ask an AI, through a draggable floating panel.</p>
+                        BrowseMind AI Assistant</a></h3>
+                <p>AI browser companion for Chromium and Brave (Manifest V3) that enables instant in-page text
+                    explanation, web context queries, and draggable AI panels powered by Ollama and OpenAI-compatible
+                    endpoints.</p>
                 <div class="tech-stack">
-                    <span>TypeScript</span><span>Manifest V3</span><span>Ollama</span><span>OpenAI API</span>
+                    <span>TypeScript</span><span>Manifest V3</span><span>Ollama</span><span>OpenAI
+                        API</span><span>Extension</span>
+                </div>
+            </article>
+
+            <!-- 04: YouTube Transcript RAG Assistant -->
+            <article class="project-card reveal" data-category="ai-agents">
+                <span class="project-tag">Generative AI / RAG</span>
+                <h3><a href="https://github.com/NishantRajora/YT---ChatBot" target="_blank" rel="noopener noreferrer">
+                        YouTube Transcript AI Assistant</a></h3>
+                <p>Context-aware video intelligence application converting YouTube transcripts into vector embeddings
+                    via FAISS, LangChain, and Ollama, paired with a high-throughput FastAPI backend for semantic
+                    Q&amp;A.</p>
+                <div class="tech-stack">
+                    <span>FastAPI</span><span>LangChain</span><span>Ollama</span><span>FAISS</span><span>RAG</span><span>Vector
+                        DB</span>
+                </div>
+            </article>
+
+            <!-- 05: CourseRAG Campus Knowledge Assistant -->
+            <article class="project-card reveal" data-category="ai-agents">
+                <span class="project-tag">Generative AI / Academic RAG</span>
+                <h3><a href="https://github.com/NishantRajora/Campus-Chatbot" target="_blank" rel="noopener noreferrer">
+                        CourseRAG Campus Assistant</a></h3>
+                <p>Local, grounded RAG knowledge engine extracting university course syllabi and PDFs with PyMuPDF,
+                    semantic chunking, FAISS vector search (all-MiniLM-L6-v2), and strict grounded synthesis via Ollama.
+                </p>
+                <div class="tech-stack">
+                    <span>Python</span><span>FAISS</span><span>PyMuPDF</span><span>Sentence-Transformers</span><span>Ollama</span><span>RAG</span>
+                </div>
+            </article>
+
+            <!-- 06: Machine Learning Crop Yield Drivers -->
+            <article class="project-card reveal" data-category="ml-analytics">
+                <span class="project-tag">Explainable AI / Feature Engineering</span>
+                <h3><a href="https://github.com/NishantRajora/machine-learning-crop-yield-drivers" target="_blank"
+                        rel="noopener noreferrer">Machine Learning Crop Yield Drivers</a></h3>
+                <p>Predictive machine learning pipeline isolating critical agricultural yield drivers using XGBoost,
+                    systematic feature selection, and SHAP explainability matrices for transparent agronomic decisions.
+                </p>
+                <div class="tech-stack">
+                    <span>Python</span><span>XGBoost</span><span>SHAP</span><span>Scikit-Learn</span><span>Feature
+                        Selection</span>
+                </div>
+            </article>
+
+            <!-- 07: AQI Prediction India -->
+            <article class="project-card reveal" data-category="ml-analytics">
+                <span class="project-tag">Environmental Intelligence / Forecasting</span>
+                <h3><a href="https://github.com/NishantRajora/AQI-prediction-india-ml" target="_blank"
+                        rel="noopener noreferrer">AQI Prediction India</a></h3>
+                <p>Time-series machine learning system forecasting air quality indices across Indian metropolitan
+                    centers using Random Forest and XGBoost, packaged in Docker and deployed as a Streamlit application.
+                </p>
+                <div class="tech-stack">
+                    <span>Python</span><span>XGBoost</span><span>Random
+                        Forest</span><span>Streamlit</span><span>Docker</span><span>Time-Series</span>
+                </div>
+            </article>
+
+            <!-- 08: OS Kernel Vulnerabilities Analytics -->
+            <article class="project-card reveal" data-category="ml-analytics">
+                <span class="project-tag">Cybersecurity Analytics / CVE</span>
+                <h3><a href="https://github.com/NishantRajora/Analysing-OS-Kernel-Vulnerabilities-main" target="_blank"
+                        rel="noopener noreferrer">OS Kernel Vulnerabilities Analytics</a></h3>
+                <p>Exploratory data analysis of operating system kernel vulnerabilities (2020–2025) sourced from the
+                    National Vulnerability Database (NVD), tracking severity distribution, CVE growth, and attack
+                    vectors.</p>
+                <div class="tech-stack">
+                    <span>Python</span><span>Pandas</span><span>Matplotlib</span><span>Cybersecurity</span><span>CVE
+                        Analytics</span>
+                </div>
+            </article>
+
+            <!-- 09: Amazon Sales 2025 Dashboard -->
+            <article class="project-card reveal" data-category="bi-data">
+                <span class="project-tag">Business Intelligence / Tableau</span>
+                <h3><a href="https://github.com/NishantRajora/Amazon-Sales-2025-Dashboard-Tableau-" target="_blank"
+                        rel="noopener noreferrer">Amazon Sales 2025 Analytics Story</a></h3>
+                <p>Executive Tableau BI dashboard and interactive Story analyzing Amazon e-commerce performance, product
+                    category profitability, customer behavior, and regional delivery metrics.</p>
+                <div class="tech-stack">
+                    <span>Tableau</span><span>Business Intelligence</span><span>Storytelling</span><span>KPI
+                        Architecture</span>
+                </div>
+            </article>
+
+            <!-- 10: Key-Switcher -->
+            <article class="project-card reveal" data-category="systems-tools">
+                <span class="project-tag">Developer Utilities / Desktop GUI</span>
+                <h3><a href="https://github.com/NishantRajora/Key-Switcher" target="_blank" rel="noopener noreferrer">
+                        Key-Switcher Claude Code Manager</a></h3>
+                <p>Windows desktop utility built with PySide6 for rapid switching between Claude Code API keys, custom
+                    LLM providers, base URLs, and model profiles using Excel-backed credential storage.</p>
+                <div class="tech-stack">
+                    <span>Python</span><span>PySide6</span><span>Qt</span><span>Developer Tools</span><span>Excel
+                        Integration</span>
+                </div>
+            </article>
+
+            <!-- 11: FileWave Pro LAN Server -->
+            <article class="project-card reveal" data-category="systems-tools">
+                <span class="project-tag">Systems Engineering / Networking</span>
+                <h3><a href="https://github.com/NishantRajora/FileWave-File-Server" target="_blank"
+                        rel="noopener noreferrer">FileWave Pro LAN Server</a></h3>
+                <p>High-performance local area network file server featuring a Tkinter desktop dashboard and responsive
+                    web client supporting drag-and-drop uploads, media streaming, and live previews.</p>
+                <div class="tech-stack">
+                    <span>Python</span><span>Tkinter</span><span>HTTP
+                        Server</span><span>HTML5</span><span>Networking</span>
+                </div>
+            </article>
+
+            <!-- 12: MyBrowser Desktop Chromium Client -->
+            <article class="project-card reveal" data-category="systems-tools">
+                <span class="project-tag">Systems Engineering / Chromium</span>
+                <h3><a href="https://github.com/NishantRajora/AI-Browser" target="_blank" rel="noopener noreferrer">
+                        MyBrowser Desktop Chromium Client</a></h3>
+                <p>Custom desktop browser engineered with Python, PySide6, and QtWebEngine, incorporating persistent
+                    multi-tab routing, session management, and planned on-device quiz verification.</p>
+                <div class="tech-stack">
+                    <span>Python</span><span>PySide6</span><span>QtWebEngine</span><span>Chromium</span><span>Desktop
+                        App</span>
+                </div>
+            </article>
+
+            <!-- 13: Caffeination Wellness Predictor -->
+            <article class="project-card reveal" data-category="ml-analytics">
+                <span class="project-tag">Predictive Analytics / KNIME</span>
+                <h3><a href="https://github.com/NishantRajora/KNIME-Powered-Caffeination-Wellness-Predictor"
+                        target="_blank" rel="noopener noreferrer">Caffeination &amp; Wellness Predictor</a></h3>
+                <p>End-to-end KNIME data science workflow analyzing the Global Coffee Health dataset to model sleep
+                    quality, health issue severity, and circadian disruption from lifestyle attributes.</p>
+                <div class="tech-stack">
+                    <span>KNIME</span><span>Data Science Workflow</span><span>Feature Engineering</span><span>Model
+                        Benchmarking</span>
+                </div>
+            </article>
+
+            <!-- 14: Weather Type ML Classification -->
+            <article class="project-card reveal" data-category="ml-analytics">
+                <span class="project-tag">Machine Learning / KNIME</span>
+                <h3><a href="https://github.com/NishantRajora/weather-type-classification-knime" target="_blank"
+                        rel="noopener noreferrer">Weather Type ML Classification</a></h3>
+                <p>Machine learning benchmark comparing decision trees, random forests, and regression algorithms in
+                    KNIME for synthetic weather pattern classification and continuous temperature prediction.</p>
+                <div class="tech-stack">
+                    <span>KNIME</span><span>Machine Learning</span><span>Classification</span><span>Temperature
+                        Regression</span>
+                </div>
+            </article>
+
+            <!-- 15: Aadhaar Enrolment & Societal Trends -->
+            <article class="project-card reveal" data-category="bi-data">
+                <span class="project-tag">Demographic Data Analytics</span>
+                <h3><a href="https://github.com/NishantRajora/Societal-Trends-in-Aadhaar-Enrolment-and-Updates"
+                        target="_blank" rel="noopener noreferrer">Aadhaar Enrolment &amp; Societal Trends</a></h3>
+                <p>Large-scale analysis of Indian national identity updates across states, identifying demographic shift
+                    ratios, biometric update lifecycles, and regional documentation trends.</p>
+                <div class="tech-stack">
+                    <span>Jupyter Notebook</span><span>Python</span><span>Pandas</span><span>Demographic
+                        Analytics</span>
+                </div>
+            </article>
+
+            <!-- 16: NCU Course Explorer LMS Portal -->
+            <article class="project-card reveal" data-category="systems-tools">
+                <span class="project-tag">Web Applications / Search</span>
+                <h3><a href="https://github.com/NishantRajora/Course-Explorer" target="_blank"
+                        rel="noopener noreferrer">NCU Course Explorer LMS Portal</a></h3>
+                <p>Instant client-side search engine for university LMS curricula, enabling direct course ID queries,
+                    syllabus indexing, and seamless deep-linking to official academic modules.</p>
+                <div class="tech-stack">
+                    <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>CSV Parsing</span><span>Client
+                        Search</span>
+                </div>
+            </article>
+
+            <!-- 17: Smart School Bell & Access Automation -->
+            <article class="project-card reveal" data-category="systems-tools">
+                <span class="project-tag">Embedded Systems / IoT</span>
+                <h3><a href="https://github.com/NishantRajora/Smart-School-Bell" target="_blank"
+                        rel="noopener noreferrer">Smart School Bell &amp; Access Automation</a></h3>
+                <p>Microcontroller automation system in C++ / Arduino managing school timetable alerts, automatic bell
+                    ringing schedules, LCD status telemetry, and servo-controlled door locks.</p>
+                <div class="tech-stack">
+                    <span>C++</span><span>Arduino</span><span>Embedded C</span><span>Hardware Automation</span><span>LCD
+                        / Servos</span>
                 </div>
             </article>
 

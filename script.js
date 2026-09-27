@@ -424,3 +424,47 @@ window.closeMobileMenu = closeMobileMenu;
     }, { passive: true });
   });
 })();
+
+/* ── PROJECT CATEGORY FILTERS ── */
+(function initProjectFilters() {
+  const filterContainer = document.querySelector('.project-filters');
+  const filterBtns = document.querySelectorAll('.filter-btn');
+  const projectCards = document.querySelectorAll('.projects-grid .project-card');
+  if (!filterContainer || !filterBtns.length || !projectCards.length) return;
+
+  filterBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      const filter = btn.getAttribute('data-filter') || 'all';
+
+      // Update active state on filter buttons & aria attributes
+      filterBtns.forEach(b => {
+        const isActive = (b === btn);
+        b.classList.toggle('active', isActive);
+        b.setAttribute('aria-selected', String(isActive));
+      });
+
+      // Filter project cards and apply subtle fade animation
+      let visibleIndex = 0;
+      projectCards.forEach(card => {
+        const category = card.getAttribute('data-category');
+        const matches = (filter === 'all' || category === filter);
+
+        if (matches) {
+          card.classList.remove('is-hidden');
+          card.classList.add('visible');
+
+          // Reset and trigger smooth animation
+          card.classList.remove('filter-animate');
+          void card.offsetWidth; // Force DOM reflow
+          card.style.animationDelay = `${Math.min(visibleIndex * 45, 270)}ms`;
+          card.classList.add('filter-animate');
+
+          visibleIndex++;
+        } else {
+          card.classList.add('is-hidden');
+          card.classList.remove('filter-animate');
+        }
+      });
+    });
+  });
+})();
