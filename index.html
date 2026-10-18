@@ -10,43 +10,39 @@
     <meta name="google-site-verification" content="ksPhDkRJzH16OX1A7lV1g3c4y0D1V8mcKqygy16zTvw" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@200;400;600;700&display=swap" rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&family=Inter:wght@400;500;600&display=swap"
+        rel="stylesheet" />
     <link rel="stylesheet" href="style.css" />
 </head>
 
 <body>
 
-    <!-- Signature Constellation & Particle Field Canvas -->
-    <canvas id="grid-canvas" aria-hidden="true"></canvas>
-
-    <!-- ═══════════════════════ NAVBAR ═══════════════════════ -->
+    <!-- ═══════════════════════ PERSISTENT SPLIT HEADER ═══════════════════════ -->
     <nav class="navbar" id="navbar">
-        <a class="nav-logo" href="#hero">
-            <svg class="logo-mark" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                <polygon points="12 2, 22 20, 2 20" fill="url(#nav-logo-grad)" />
-                <defs>
-                    <linearGradient id="nav-logo-grad" x1="0%" y1="0%" x2="100%" y2="100%">
-                        <stop offset="0%" stop-color="#8052ff" />
-                        <stop offset="100%" stop-color="#15846e" />
-                    </linearGradient>
-                </defs>
-            </svg>
-            <span>Nishant Rajora</span>
-        </a>
-
+        <!-- Left: Soft Navigation Pills -->
         <ul class="nav-links">
-            <li><a href="#projects">Projects</a></li>
+            <li><a href="#projects">Works</a></li>
+            <li><a href="#manifesto">Manifesto</a></li>
             <li><a href="#about">About</a></li>
             <li><a href="#skills">Skills</a></li>
+            <li><a href="#faq">FAQ</a></li>
             <li><a href="#contact">Contact</a></li>
         </ul>
 
+        <!-- Center: Two-line Editorial Wordmark Lockup -->
+        <a class="nav-logo" href="#hero">
+            <span class="wordmark-title">Nishant Rajora</span>
+            <span class="wordmark-sub">AI Engineering Office</span>
+        </a>
+
+        <!-- Right: Availability Indicator & Conversion Pill -->
         <div class="nav-actions">
             <div class="nav-status">
                 <span class="status-dot" aria-hidden="true"></span>
-                <span>Available for AI Engineering roles</span>
+                <span>Available for AI roles</span>
             </div>
-            <a href="#contact" class="nav-cta">Get in Touch</a>
+            <a href="#contact" class="btn-compact">Get in Touch</a>
         </div>
 
         <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false"
@@ -55,10 +51,13 @@
         </button>
     </nav>
 
+    <!-- Mobile Editorial Drawer Menu -->
     <div class="mobile-menu" id="mobileMenu">
-        <a href="#projects" onclick="closeMobileMenu()">Projects</a>
+        <a href="#projects" onclick="closeMobileMenu()">Works</a>
+        <a href="#manifesto" onclick="closeMobileMenu()">Manifesto</a>
         <a href="#about" onclick="closeMobileMenu()">About</a>
         <a href="#skills" onclick="closeMobileMenu()">Skills</a>
+        <a href="#faq" onclick="closeMobileMenu()">FAQ</a>
         <a href="#contact" onclick="closeMobileMenu()">Contact</a>
     </div>
 
@@ -67,50 +66,66 @@
         <div class="hero-content">
 
             <div class="hero-left reveal">
-                <p class="kicker">AI Engineer • Autonomous Systems &amp; Deep Learning</p>
+                <p class="kicker">AI Engineering Office • New Delhi / Gurugram</p>
 
-                <h1 class="hero-name">
+                <h1 class="hero-display">
                     Architecting autonomous<br />
-                    AI agents &amp;<br />
-                    <span class="hero-name-accent">production models.</span>
+                    <span class="hero-display-italic">AI systems &amp;</span><br />
+                    production models.
                 </h1>
 
                 <p class="hero-desc">
-                    I'm an <strong>AI Engineer</strong> focused on building autonomous agentic workflows,
-                    production-grade RAG architectures, and deep learning systems. From local LLM
-                    orchestration and vector retrieval to real-time computer vision inference and backend deployment.
+                    Bridging the gap between frontier foundation models and deterministic software.
+                    Specializing in autonomous multi-agent orchestration, grounded RAG pipelines,
+                    and real-time deep learning inference that ships.
                 </p>
 
-                <div class="hero-cta">
-                    <a href="#projects" class="btn-primary">View my work</a>
-                    <a href="#contact" class="btn-ghost">Get in touch</a>
+                <!-- Industry Filter Tags -->
+                <div class="hero-tags">
+                    <span class="hero-tag"><span class="tag-dot"></span>Agentic AI</span>
+                    <span class="hero-tag"><span class="tag-dot"></span>Production RAG</span>
+                    <span class="hero-tag"><span class="tag-dot"></span>Computer Vision</span>
+                    <span class="hero-tag"><span class="tag-dot"></span>Explainable ML</span>
+                    <span class="hero-tag"><span class="tag-dot"></span>FastAPI Serving</span>
                 </div>
 
+                <div class="hero-cta">
+                    <a href="#projects" class="btn-primary">Explore Selected Works ↓</a>
+                    <a href="#manifesto" class="btn-ghost">Engineering Manifesto →</a>
+                </div>
+
+                <!-- Live Editorial Telemetry Strip -->
                 <dl class="hero-stats">
                     <div class="stat">
-                        <dt class="stat-label">Projects shipped</dt>
+                        <dt class="stat-label">Repositories shipped</dt>
                         <dd class="stat-num"><span data-target="17">0</span>+</dd>
                     </div>
                     <div class="stat">
-                        <dt class="stat-label">Specializations</dt>
+                        <dt class="stat-label">Core specializations</dt>
                         <dd class="stat-num"><span data-target="4">0</span></dd>
                     </div>
                     <div class="stat">
-                        <dt class="stat-label">Core focus</dt>
-                        <dd class="stat-text">Agentic AI &amp; RAG</dd>
+                        <dt class="stat-label">Retrieval grounding</dt>
+                        <dd class="stat-text">100% Zero-Hallucination</dd>
+                    </div>
+                    <div class="stat">
+                        <dt class="stat-label">Vision inference</dt>
+                        <dd class="stat-text">&lt;50ms Real-Time</dd>
                     </div>
                 </dl>
             </div>
 
-            <div class="hero-right reveal reveal-delay">
+            <!-- Hero Right: Clean unboxed dossier card on gallery white -->
+            <div class="hero-right reveal">
                 <div class="profile-card">
-                    <div class="profile-role">AI Engineer</div>
                     <div class="profile-visual">
                         <img src="profile.png" alt="Portrait of Nishant Rajora" loading="eager" />
                     </div>
                     <div class="profile-info">
+                        <span class="profile-role">AI Engineer</span>
                         <h3 class="profile-name">Nishant Rajora</h3>
-                        <p class="profile-card-caption">Autonomous agents, production RAG &amp; deep learning systems that ship.</p>
+                        <p class="profile-card-caption">Autonomous agents, production RAG &amp; deep learning systems
+                            that ship.</p>
                         <div class="profile-links">
                             <a href="https://github.com/NishantRajora" target="_blank" rel="noopener noreferrer"
                                 aria-label="GitHub">
@@ -128,33 +143,59 @@
                             </a>
                         </div>
                     </div>
-                </div>
 
-                <div class="datasheet">
-                    <div class="datasheet-head">
-                        <span class="datasheet-id">GITHUB / ACTIVITY</span>
-                        <span class="datasheet-rev">live</span>
-                    </div>
-
-                    <div class="datasheet-stats">
-                        <img src="https://github-readme-streak-stats.herokuapp.com/?user=NishantRajora&theme=tokyonight"
-                            alt="Nishant Rajora's GitHub contribution streak stats" loading="lazy" />
+                    <div class="datasheet">
+                        <div class="datasheet-head">
+                            <span class="datasheet-id">GITHUB TELEMETRY</span>
+                            <span class="datasheet-rev">LIVE</span>
+                        </div>
+                        <div class="datasheet-stats">
+                            <img src="https://github-readme-streak-stats.herokuapp.com/?user=NishantRajora&theme=tokyonight"
+                                alt="Nishant Rajora's GitHub streak telemetry" loading="lazy" />
+                        </div>
                     </div>
                 </div>
             </div>
-        </div>
 
-        <div class="hero-scroll-hint">
-            <span>Scroll to explore</span>
-            <div class="scroll-line"></div>
         </div>
     </section>
 
-    <!-- ═══════════════════════ PROJECTS ═══════════════════════ -->
+    <!-- ═══════════════════════ PROOF ROW ═══════════════════════ -->
+    <section class="proof-strip reveal">
+        <p class="proof-statement">Production stacks, neural toolchains &amp; foundational architectures</p>
+        <ul class="proof-logos">
+            <li class="proof-logo-item">Python</li>
+            <li class="proof-logo-item">PyTorch</li>
+            <li class="proof-logo-item">LangChain</li>
+            <li class="proof-logo-item">FAISS</li>
+            <li class="proof-logo-item">YOLO11</li>
+            <li class="proof-logo-item">FastAPI</li>
+            <li class="proof-logo-item">Ollama</li>
+            <li class="proof-logo-item">Docker</li>
+            <li class="proof-logo-item">XGBoost</li>
+            <li class="proof-logo-item">SHAP</li>
+        </ul>
+    </section>
+
+    <!-- ═══════════════════════ EDITORIAL MANIFESTO BLOCK ═══════════════════════ -->
+    <section class="manifesto-block reveal" id="manifesto">
+        <h2 class="manifesto-heading">
+            Software is becoming agentic. We build the intelligence that makes it <span
+                class="manifesto-italic">grounded, deterministic &amp; fast.</span>
+        </h2>
+        <p class="manifesto-body">
+            Modern artificial intelligence is not about isolated Jupyter notebooks or cherry-picked accuracy metrics.
+            It is about architecting self-healing tool-calling loops, strictly bounded vector retrieval, real-time edge
+            computer vision,
+            and reliable production software that stands up in enterprise environments.
+        </p>
+    </section>
+
+    <!-- ═══════════════════════ PROJECTS GALLERY ═══════════════════════ -->
     <section class="section" id="projects">
         <div class="section-header reveal">
             <span class="section-index">01</span>
-            <h2 class="section-title">Projects &amp; research</h2>
+            <h2 class="section-title">Selected Works &amp; Research</h2>
         </div>
 
         <!-- Category Filter Controls -->
@@ -164,19 +205,19 @@
                 <span class="filter-count">17</span>
             </button>
             <button class="filter-btn" data-filter="ai-agents" role="tab" aria-selected="false">
-                <span class="filter-label">AI &amp; Deep Learning</span>
+                <span class="filter-label">Agentic AI &amp; Vision</span>
                 <span class="filter-count">5</span>
             </button>
             <button class="filter-btn" data-filter="ml-analytics" role="tab" aria-selected="false">
-                <span class="filter-label">ML &amp; Analytics</span>
+                <span class="filter-label">Applied ML &amp; Analytics</span>
                 <span class="filter-count">5</span>
             </button>
             <button class="filter-btn" data-filter="systems-tools" role="tab" aria-selected="false">
-                <span class="filter-label">Systems &amp; Developer Tools</span>
+                <span class="filter-label">Systems &amp; AI Tools</span>
                 <span class="filter-count">5</span>
             </button>
             <button class="filter-btn" data-filter="bi-data" role="tab" aria-selected="false">
-                <span class="filter-label">Business Intelligence &amp; Data</span>
+                <span class="filter-label">Data &amp; Intelligence</span>
                 <span class="filter-count">2</span>
             </button>
         </div>
@@ -188,9 +229,11 @@
                 <span class="project-tag">Autonomous Agentic AI / RAG</span>
                 <h3><a href="https://github.com/NishantRajora/Internal-Service-Agent" target="_blank"
                         rel="noopener noreferrer">Internal Service Agent</a></h3>
-                <p>Autonomous multi-step IT support agent integrating intent routing, grounded RAG policy retrieval, automated tier-1 incident resolution, human-in-the-loop escalation, and audit logging.</p>
+                <p>Autonomous multi-step IT support agent integrating intent routing, grounded RAG policy retrieval,
+                    automated tier-1 incident resolution, human-in-the-loop escalation, and audit logging.</p>
                 <div class="tech-stack">
-                    <span>Python</span><span>Agentic AI</span><span>LangChain</span><span>RAG</span><span>FastAPI</span><span>FAISS</span><span>Ollama</span>
+                    <span>Python</span><span>Agentic
+                        AI</span><span>LangChain</span><span>RAG</span><span>FastAPI</span><span>FAISS</span><span>Ollama</span>
                 </div>
             </article>
 
@@ -199,9 +242,11 @@
                 <span class="project-tag">Computer Vision / Deep Learning</span>
                 <h3><a href="https://github.com/NishantRajora/Traffic-Violation-Detection-Deep-Learning" target="_blank"
                         rel="noopener noreferrer">Helmet &amp; Traffic Violation Detection</a></h3>
-                <p>Real-time YOLO11n deep learning computer vision pipeline engineered for helmet vs. no-helmet rider detection with edge inference optimization for automated traffic surveillance.</p>
+                <p>Real-time YOLO11n deep learning computer vision pipeline engineered for helmet vs. no-helmet rider
+                    detection with edge inference optimization for automated traffic surveillance.</p>
                 <div class="tech-stack">
-                    <span>Python</span><span>YOLO11</span><span>PyTorch</span><span>OpenCV</span><span>Deep Learning</span><span>Edge Inference</span>
+                    <span>Python</span><span>YOLO11</span><span>PyTorch</span><span>OpenCV</span><span>Deep
+                        Learning</span><span>Edge Inference</span>
                 </div>
             </article>
 
@@ -210,9 +255,12 @@
                 <span class="project-tag">Generative AI / Browser LLM Client</span>
                 <h3><a href="https://github.com/NishantRajora/BrowseMind" target="_blank" rel="noopener noreferrer">
                         BrowseMind AI Assistant</a></h3>
-                <p>Context-aware browser AI companion (Manifest V3) that extracts on-page text, performs zero-shot reasoning, and interfaces with local Ollama instances and cloud OpenAI-compatible endpoints via a floating GUI.</p>
+                <p>Context-aware browser AI companion (Manifest V3) that extracts on-page text, performs zero-shot
+                    reasoning, and interfaces with local Ollama instances and cloud OpenAI-compatible endpoints via a
+                    floating GUI.</p>
                 <div class="tech-stack">
-                    <span>TypeScript</span><span>Manifest V3</span><span>Ollama</span><span>OpenAI API</span><span>Prompt Engineering</span>
+                    <span>TypeScript</span><span>Manifest V3</span><span>Ollama</span><span>OpenAI
+                        API</span><span>Prompt Engineering</span>
                 </div>
             </article>
 
@@ -221,9 +269,12 @@
                 <span class="project-tag">Production RAG / Semantic Search</span>
                 <h3><a href="https://github.com/NishantRajora/YT---ChatBot" target="_blank" rel="noopener noreferrer">
                         YouTube Transcript AI Assistant</a></h3>
-                <p>End-to-end video intelligence engine converting YouTube transcripts into vector embeddings via FAISS, LangChain, and Ollama, paired with an asynchronous FastAPI backend for grounded semantic Q&amp;A.</p>
+                <p>End-to-end video intelligence engine converting YouTube transcripts into vector embeddings via FAISS,
+                    LangChain, and Ollama, paired with an asynchronous FastAPI backend for grounded semantic Q&amp;A.
+                </p>
                 <div class="tech-stack">
-                    <span>FastAPI</span><span>LangChain</span><span>Ollama</span><span>FAISS</span><span>Vector DB</span><span>Semantic Search</span>
+                    <span>FastAPI</span><span>LangChain</span><span>Ollama</span><span>FAISS</span><span>Vector
+                        DB</span><span>Semantic Search</span>
                 </div>
             </article>
 
@@ -232,9 +283,12 @@
                 <span class="project-tag">Knowledge Retrieval / Grounded RAG</span>
                 <h3><a href="https://github.com/NishantRajora/Campus-Chatbot" target="_blank" rel="noopener noreferrer">
                         CourseRAG Campus Assistant</a></h3>
-                <p>Local, grounded academic RAG system that parses syllabi and PDFs via PyMuPDF, performs semantic chunking and sentence-transformer vector search (all-MiniLM-L6-v2), and prevents hallucination via Ollama.</p>
+                <p>Local, grounded academic RAG system that parses syllabi and PDFs via PyMuPDF, performs semantic
+                    chunking and sentence-transformer vector search (all-MiniLM-L6-v2), and prevents hallucination via
+                    Ollama.</p>
                 <div class="tech-stack">
-                    <span>Python</span><span>FAISS</span><span>PyMuPDF</span><span>Sentence-Transformers</span><span>Ollama</span><span>RAG Grounding</span>
+                    <span>Python</span><span>FAISS</span><span>PyMuPDF</span><span>Sentence-Transformers</span><span>Ollama</span><span>RAG
+                        Grounding</span>
                 </div>
             </article>
 
@@ -243,9 +297,12 @@
                 <span class="project-tag">Explainable AI (XAI) / Gradient Boosting</span>
                 <h3><a href="https://github.com/NishantRajora/machine-learning-crop-yield-drivers" target="_blank"
                         rel="noopener noreferrer">Machine Learning Crop Yield Drivers</a></h3>
-                <p>Predictive machine learning pipeline isolating critical agricultural yield drivers using XGBoost ensembles, rigorous feature selection, and SHAP explainability matrices for transparent agronomic decisions.</p>
+                <p>Predictive machine learning pipeline isolating critical agricultural yield drivers using XGBoost
+                    ensembles, rigorous feature selection, and SHAP explainability matrices for transparent agronomic
+                    decisions.</p>
                 <div class="tech-stack">
-                    <span>Python</span><span>XGBoost</span><span>SHAP</span><span>Scikit-Learn</span><span>Feature Selection</span><span>XAI</span>
+                    <span>Python</span><span>XGBoost</span><span>SHAP</span><span>Scikit-Learn</span><span>Feature
+                        Selection</span><span>XAI</span>
                 </div>
             </article>
 
@@ -254,9 +311,11 @@
                 <span class="project-tag">Time-Series Forecasting / Model Serving</span>
                 <h3><a href="https://github.com/NishantRajora/AQI-prediction-india-ml" target="_blank"
                         rel="noopener noreferrer">AQI Prediction India</a></h3>
-                <p>End-to-end environmental forecasting pipeline modeling multi-pollutant time-series patterns with Random Forest and XGBoost, packaged in Docker and deployed as a Streamlit application.</p>
+                <p>End-to-end environmental forecasting pipeline modeling multi-pollutant time-series patterns with
+                    Random Forest and XGBoost, packaged in Docker and deployed as a Streamlit application.</p>
                 <div class="tech-stack">
-                    <span>Python</span><span>XGBoost</span><span>Random Forest</span><span>Streamlit</span><span>Docker</span><span>Time-Series ML</span>
+                    <span>Python</span><span>XGBoost</span><span>Random
+                        Forest</span><span>Streamlit</span><span>Docker</span><span>Time-Series ML</span>
                 </div>
             </article>
 
@@ -265,9 +324,11 @@
                 <span class="project-tag">Threat Intelligence / Security Analytics</span>
                 <h3><a href="https://github.com/NishantRajora/Analysing-OS-Kernel-Vulnerabilities-main" target="_blank"
                         rel="noopener noreferrer">OS Kernel Vulnerabilities Analytics</a></h3>
-                <p>Data-driven vulnerability analysis of operating system kernels (2020–2025) across National Vulnerability Database (NVD) records, tracking severity distributions and CVE attack patterns.</p>
+                <p>Data-driven vulnerability analysis of operating system kernels (2020–2025) across National
+                    Vulnerability Database (NVD) records, tracking severity distributions and CVE attack patterns.</p>
                 <div class="tech-stack">
-                    <span>Python</span><span>Pandas</span><span>Matplotlib</span><span>Cybersecurity</span><span>CVE Analytics</span>
+                    <span>Python</span><span>Pandas</span><span>Matplotlib</span><span>Cybersecurity</span><span>CVE
+                        Analytics</span>
                 </div>
             </article>
 
@@ -289,9 +350,11 @@
                 <span class="project-tag">AI Developer Tooling / LLM Routing</span>
                 <h3><a href="https://github.com/NishantRajora/Key-Switcher" target="_blank" rel="noopener noreferrer">
                         Key-Switcher Claude Code Manager</a></h3>
-                <p>Windows desktop utility built with PySide6 for dynamic switching between Claude Code configurations, custom LLM providers, base endpoints, and model parameters with secure credential management.</p>
+                <p>Windows desktop utility built with PySide6 for dynamic switching between Claude Code configurations,
+                    custom LLM providers, base endpoints, and model parameters with secure credential management.</p>
                 <div class="tech-stack">
-                    <span>Python</span><span>PySide6</span><span>Qt</span><span>LLM Configuration</span><span>Developer Tools</span>
+                    <span>Python</span><span>PySide6</span><span>Qt</span><span>LLM Configuration</span><span>Developer
+                        Tools</span>
                 </div>
             </article>
 
@@ -389,27 +452,34 @@
         </div>
     </section>
 
-    <!-- ═══════════════════════ ABOUT ═══════════════════════ -->
+    <!-- ═══════════════════════ ABOUT & SPECIALIZATIONS ═══════════════════════ -->
     <section class="section" id="about">
         <div class="section-header reveal">
             <span class="section-index">02</span>
-            <h2 class="section-title">About</h2>
+            <h2 class="section-title">About &amp; Disciplines</h2>
         </div>
 
         <div class="about-grid reveal">
             <div class="about-text">
                 <p>
-                    I'm an <strong>AI Engineer</strong> focused on bridging the gap between cutting-edge foundation models and production-grade software. Rather than training models that only live in isolated notebooks, I build <strong>autonomous agentic workflows</strong>, <strong>grounded RAG architectures</strong>, and <strong>real-time deep learning pipelines</strong> engineered for reliability, low latency, and zero hallucination.
+                    I'm an <strong>AI Engineer</strong> focused on bridging the gap between cutting-edge foundation
+                    models and production-grade software. Rather than training models that only live in isolated
+                    notebooks, I build <strong>autonomous agentic workflows</strong>, <strong>grounded RAG
+                        architectures</strong>, and <strong>real-time deep learning pipelines</strong> engineered for
+                    reliability, low latency, and zero hallucination.
                 </p>
                 <p>
-                    My work spans the end-to-end AI engineering stack: from <span class="hl">orchestrating local LLMs &amp; tool-calling agents</span> with LangChain and Ollama, designing dense vector embeddings (FAISS), and building high-throughput FastAPI backends, to fine-tuning YOLO11 vision systems and deploying explainable ML (SHAP) models with Docker.
+                    My work spans the end-to-end AI engineering stack: from <span class="hl">orchestrating local LLMs
+                        &amp; tool-calling agents</span> with LangChain and Ollama, designing dense vector embeddings
+                    (FAISS), and building high-throughput FastAPI backends, to fine-tuning YOLO11 vision systems and
+                    deploying explainable ML (SHAP) models with Docker.
                 </p>
 
                 <ul class="fact-list">
                     <li><span>Location</span>Gurugram, Haryana, India</li>
                     <li><span>Education</span>B.Tech CSE — Data Science Specialization</li>
                     <li><span>Specialization</span>Agentic AI, Production RAG &amp; Deep Learning</li>
-                    <li><span>Engineering Philosophy</span>Grounded generation, modular agents &amp; production-first systems</li>
+                    <li><span>Philosophy</span>Grounded generation, modular agents &amp; production-first systems</li>
                     <li><span>Targeting</span>AI Engineer &amp; Machine Learning Engineer Roles</li>
                 </ul>
             </div>
@@ -446,13 +516,13 @@
     <section class="section" id="skills">
         <div class="section-header reveal">
             <span class="section-index">03</span>
-            <h2 class="section-title">Skills &amp; technologies</h2>
+            <h2 class="section-title">Technical Matrix</h2>
         </div>
 
         <div class="skills-categories reveal">
 
             <div class="skill-group">
-                <div class="skill-group-label">Agentic AI &amp; LLM Systems</div>
+                <div class="skill-group-label">Agentic AI &amp; LLMs</div>
                 <div class="skill-tags">
                     <span class="skill-tag">Agentic AI Workflows</span>
                     <span class="skill-tag">Production RAG</span>
@@ -467,7 +537,7 @@
             </div>
 
             <div class="skill-group">
-                <div class="skill-group-label">Deep Learning &amp; Computer Vision</div>
+                <div class="skill-group-label">Deep Learning &amp; Vision</div>
                 <div class="skill-tags">
                     <span class="skill-tag">PyTorch</span>
                     <span class="skill-tag">YOLO11 / YOLOv8</span>
@@ -480,7 +550,7 @@
             </div>
 
             <div class="skill-group">
-                <div class="skill-group-label">Machine Learning &amp; Explainability</div>
+                <div class="skill-group-label">ML &amp; Explainability</div>
                 <div class="skill-tags">
                     <span class="skill-tag">Scikit-Learn</span>
                     <span class="skill-tag">XGBoost</span>
@@ -493,7 +563,7 @@
             </div>
 
             <div class="skill-group">
-                <div class="skill-group-label">Backend, Serving &amp; Systems</div>
+                <div class="skill-group-label">Backend &amp; Serving</div>
                 <div class="skill-tags">
                     <span class="skill-tag">Python</span>
                     <span class="skill-tag">FastAPI (Async)</span>
@@ -506,7 +576,7 @@
             </div>
 
             <div class="skill-group">
-                <div class="skill-group-label">Data Engineering &amp; Storage</div>
+                <div class="skill-group-label">Data &amp; Storage</div>
                 <div class="skill-tags">
                     <span class="skill-tag">SQL &amp; MySQL</span>
                     <span class="skill-tag">MongoDB</span>
@@ -533,53 +603,106 @@
         </div>
     </section>
 
+    <!-- ═══════════════════════ FAQ SPLIT SECTION ═══════════════════════ -->
+    <section class="section" id="faq">
+        <div class="faq-section reveal">
+            <div class="faq-intro">
+                <span class="section-index">04</span>
+                <h2>Architecture &amp; Engineering FAQ</h2>
+                <p>Key design principles, reliability guardrails, and how I approach production artificial intelligence.
+                </p>
+                <div>
+                    <a href="#contact" class="btn-primary">Discuss an AI Role →</a>
+                </div>
+            </div>
+
+            <ul class="faq-list">
+                <li class="faq-item active">
+                    <button class="faq-question" aria-expanded="true">
+                        <span>How do you prevent hallucinations in production RAG systems?</span>
+                        <span class="faq-toggle-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Through a multi-layer verification architecture: precision document ingestion (PyMuPDF),
+                            semantic chunking with overlapping context windows, dual-stage embedding search with FAISS,
+                            and strict prompt grounding constraints that restrict generation exclusively to verified
+                            retrieved context with source attribution.</p>
+                    </div>
+                </li>
+
+                <li class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>What is your architecture pattern for autonomous agentic workflows?</span>
+                        <span class="faq-toggle-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Agents are built using modular planning loops with LangChain, typed Pydantic tool-calling
+                            schemas, dynamic local Ollama or cloud model routing, and automatic human-in-the-loop
+                            escalation protocols backed by comprehensive audit trails.</p>
+                    </div>
+                </li>
+
+                <li class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>How do you optimize computer vision models for low-latency edge deployment?</span>
+                        <span class="faq-toggle-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>By pairing quantized lightweight architectures (like YOLO11n) with PyTorch tensor
+                            optimizations and asynchronous OpenCV video stream pipelines, achieving sustained real-time
+                            inference under 50ms per frame.</p>
+                    </div>
+                </li>
+
+                <li class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>How do you balance model predictive power with interpretability?</span>
+                        <span class="faq-toggle-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>By deploying high-capacity gradient boosted ensembles (XGBoost) paired with SHAP (Shapley
+                            Additive Explanations) matrices, yielding rigorous mathematical explanations for individual
+                            feature contributions without sacrificing predictive accuracy.</p>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </section>
+
     <!-- ═══════════════════════ CONTACT ═══════════════════════ -->
     <section class="section" id="contact">
         <div class="section-header reveal">
-            <span class="section-index">04</span>
-            <h2 class="section-title">Let's connect</h2>
+            <span class="section-index">05</span>
+            <h2 class="section-title">Let's Connect</h2>
         </div>
 
         <div class="contact-wrapper reveal">
             <div class="contact-card">
-                <p class="contact-intro">
-                    Actively seeking <strong>AI Engineer</strong> and <strong>Machine Learning Engineer</strong> roles, internships, and technical research collaborations. The fastest way to reach me is email.
-                </p>
+                <h3 class="contact-intro">
+                    Let's build intelligence that matters. Open to AI Engineer and Machine Learning roles, internships,
+                    and technical collaborations.
+                </h3>
 
                 <div class="contact-items">
 
                     <a class="contact-item" href="mailto:nishantrajora100@gmail.com">
-                        <div class="ci-icon">
-                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                stroke-width="1.8">
-                                <rect x="2" y="4" width="20" height="16" rx="2" />
-                                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
-                            </svg>
-                        </div>
                         <div class="ci-info">
-                            <span class="ci-label">Email</span>
+                            <span class="ci-label">Direct Correspondence</span>
                             <span class="ci-value">nishantrajora100@gmail.com</span>
                         </div>
                         <div class="ci-arrow" aria-hidden="true">→</div>
                     </a>
 
                     <div class="contact-item">
-                        <div class="ci-icon">
-                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                stroke-width="1.8">
-                                <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
-                                <circle cx="12" cy="10" r="3" />
-                            </svg>
-                        </div>
                         <div class="ci-info">
-                            <span class="ci-label">Location</span>
-                            <span class="ci-value">Gurugram, Haryana</span>
+                            <span class="ci-label">Engineering Office Base</span>
+                            <span class="ci-value">Gurugram / New Delhi, India</span>
                         </div>
                     </div>
 
-                    <div class="contact-item contact-item-social">
+                    <div class="contact-item">
                         <div class="ci-info">
-                            <span class="ci-label">Elsewhere</span>
+                            <span class="ci-label">Networks &amp; Code Profiles</span>
                             <div class="social-links">
                                 <a href="https://linkedin.com/in/nishant-rajora" target="_blank"
                                     rel="noopener noreferrer">LinkedIn</a>
@@ -604,10 +727,9 @@
 
     <!-- ═══════════════════════ FOOTER ═══════════════════════ -->
     <footer class="footer">
-        <div class="footer-line"></div>
         <div class="footer-inner">
-            <span class="footer-logo">Nishant Rajora</span>
-            <span class="footer-copy">© 2025 — All rights reserved.</span>
+            <span class="footer-logo">Nishant Rajora • AI Engineering Office</span>
+            <span class="footer-copy">© 2026 — All rights reserved.</span>
         </div>
     </footer>
 
