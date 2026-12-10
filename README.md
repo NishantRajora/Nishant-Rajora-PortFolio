@@ -1,6 +1,6 @@
 # Nishant Rajora Portfolio
 
-Personal portfolio website for Nishant Rajora, an **AI Engineer** specializing in Autonomous Agentic Systems, Production RAG Pipelines, Computer Vision, and Applied Deep Learning.
+Personal portfolio website for **Nishant Rajora** — Computer Science & Engineering (Data Science) undergraduate specializing in **Data Science, AI, LLMs, Machine Learning, ETL Pipelines, and Business Intelligence**.
 
 ## Live Website
 
@@ -8,30 +8,49 @@ Personal portfolio website for Nishant Rajora, an **AI Engineer** specializing i
 
 ## About the Website
 
-The portfolio presents Nishant's engineering work, AI architectures, technical skills, and contact details through a responsive single-page experience. It includes:
+The portfolio presents Nishant's projects, credentials, technical stack, and contact details through a responsive single-page editorial experience. It includes:
 
-- Flagship autonomous agentic AI, real-time computer vision, grounded RAG, and applied machine learning projects
-- About section highlighting AI engineering philosophy, core specializations, and career objectives
-- Skills and technologies organized around modern foundation models, deep learning, MLOps, and systems engineering
-- Contact details and links to professional and coding profiles
-- Responsive navigation with a mobile menu
-- Scroll reveal animations, animated statistics, and an interactive particle constellation canvas background
+- **Selected Works & Research**: Filterable gallery of 18+ projects spanning Agentic AI & RAG, Computer Vision (YOLOv8), Time-Series ML, Business Intelligence (Tableau), and Systems Engineering
+- **Education & Credentials**: Academic background (B.Tech CSE – Data Science at The NorthCap University, CGPA 7.94), Hackathons & Competitions (SIH 2025 Semifinalist, UIDAI Data Hackathon 2026, i.Mobilothon 5.0), and Certifications (Microsoft Azure AI Fundamentals, TATA Forage)
+- **About & Disciplines**: Overview of core focus areas across Analytics & BI, Machine Learning & Vision, LLM & RAG Systems, and Data Engineering & Serving
+- **Technical Matrix & GitHub Telemetry**: Skills organized across Languages, Generative AI & LLMs, ML & Deep Learning, Data Engineering & Big Data, BI & Visualization, and App Serving & DevOps, paired with live GitHub activity cards
+- **Architecture & Engineering FAQ**: Interactive accordion covering RAG grounding, agentic workflows, edge vision optimization, and explainable ML
+- **Contact & Profiles**: Direct email, phone, location, and links to GitHub, LinkedIn, LeetCode, HackerRank, CodeChef, and Instagram
+
+## GitHub Stats & Activity
+
+<div align="center">
+
+<img src="https://komarev.com/ghpvc/?username=NishantRajora&label=PROFILE+VIEWS&style=for-the-badge&color=0d47a1" alt="Profile views"/>
+
+<br/><br/>
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=NishantRajora&theme=tokyonight" width="94%" alt="GitHub profile summary"/>
+
+<br/><br/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NishantRajora&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=22D3EE" height="170" alt="Top languages"/>
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=NishantRajora&theme=tokyonight&hide_border=true&background=0D1117&ring=22D3EE&fire=22D3EE&currStreakLabel=22D3EE" width="68%" alt="GitHub streak"/>
+
+</div>
 
 ## Technologies Used
 
 - HTML5
 - CSS3
 - Vanilla JavaScript
-- Canvas API
-- Google Fonts
+- Google Fonts (`Cormorant Garamond`, `DM Sans`, `Inter`)
 
 ## Project Structure
 
 ```text
 .
 ├── index.html    # Main portfolio page
-├── style.css     # Layout, styling, responsive design, and animations
-├── script.js     # Navigation, animations, counters, and interactive behavior
+├── style.css     # Editorial layout, styling, and responsive design
+├── script.js     # Navigation, category filters, FAQ accordion, and scroll reveals
 └── profile.png   # Profile image used in the hero section
 ```
 
@@ -54,4 +73,5 @@ Then open http://localhost:8000 in your browser.
 
 - Email: nishantrajora100@gmail.com
 - GitHub: [NishantRajora](https://github.com/NishantRajora)
-- LinkedIn: [nishant-rajora](https://linkedin.com/in/nishant-rajora)
+- LinkedIn: [nishant-rajora](https://www.linkedin.com/in/nishant-rajora/)
+- LeetCode: [nishant_rajora](https://leetcode.com/u/nishant_rajora)
