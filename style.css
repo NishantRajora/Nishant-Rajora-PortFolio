@@ -1298,6 +1298,75 @@ canvas#grid-canvas {
   background-color: #ededed;
 }
 
+/* GitHub Activity & Telemetry Block */
+.github-telemetry {
+  margin-top: var(--spacing-64);
+  padding-top: var(--spacing-48);
+  border-top: 1px solid var(--color-border-hairline);
+}
+
+.github-telemetry-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: var(--spacing-24);
+  flex-wrap: wrap;
+  margin-bottom: var(--spacing-32);
+}
+
+.github-telemetry-sub {
+  font-family: var(--font-sans);
+  font-size: 14px;
+  color: var(--color-quiet-gray);
+  margin-top: 4px;
+}
+
+.github-telemetry-meta {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-16);
+  flex-wrap: wrap;
+}
+
+.github-views-badge {
+  height: 28px;
+  width: auto;
+  border-radius: 6px;
+}
+
+.github-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--spacing-24);
+}
+
+.github-card {
+  background-color: #0d1117;
+  border-radius: var(--radius-utilitysurfaces);
+  border: 1px solid var(--color-border-hairline);
+  padding: var(--spacing-16);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  transition: transform var(--transition-smooth), box-shadow var(--transition-smooth);
+}
+
+.github-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.08);
+}
+
+.github-card-wide {
+  grid-column: 1 / -1;
+}
+
+.github-card img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
 /* ═══════════════════════ FAQ SPLIT SECTION ═══════════════════════ */
 .faq-section {
   display: grid;
@@ -1617,5 +1686,13 @@ canvas#grid-canvas {
   .fact-list li {
     grid-template-columns: 1fr;
     gap: 4px;
+  }
+
+  .github-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .github-card-wide {
+    grid-column: auto;
   }
 }
