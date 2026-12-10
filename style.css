@@ -971,6 +971,173 @@ canvas#grid-canvas {
   border-color: rgba(0, 0, 0, 0.14);
 }
 
+/* ═══════════════════════ EXPERIENCE & CREDENTIALS SECTION ═══════════════════════ */
+.credentials-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--spacing-64);
+  align-items: start;
+}
+
+.credentials-col {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-48);
+}
+
+.cred-block {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-16);
+}
+
+.cred-card {
+  background-color: var(--color-paper-gray);
+  border: 1px solid var(--color-border-hairline);
+  border-radius: var(--radius-utilitysurfaces);
+  padding: 28px;
+  transition: background-color var(--transition-smooth), border-color var(--transition-smooth);
+}
+
+.cred-card:hover {
+  background-color: var(--color-gallery-white);
+  border-color: rgba(0, 0, 0, 0.16);
+}
+
+.cred-card-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: var(--spacing-16);
+  margin-bottom: var(--spacing-16);
+}
+
+.cred-card-head h3,
+.edu-head h3,
+.cred-row-head h3,
+.cert-item h3 {
+  font-family: var(--font-serif);
+  font-size: 22px;
+  font-weight: var(--font-weight-light);
+  letter-spacing: -0.4px;
+  line-height: 1.25;
+  color: var(--color-ink);
+}
+
+.cred-role {
+  font-family: var(--font-sans);
+  font-size: 14px;
+  color: #444444;
+  margin-top: 2px;
+}
+
+.cred-period {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--color-quiet-gray);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.cred-bullets {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.cred-bullets li {
+  position: relative;
+  padding-left: 16px;
+  font-family: var(--font-sans);
+  font-size: 14px;
+  line-height: 1.6;
+  color: #3a3a3a;
+}
+
+.cred-bullets li::before {
+  content: '·';
+  position: absolute;
+  left: 0;
+  top: 0;
+  font-weight: var(--font-weight-bold);
+  color: var(--color-ink);
+}
+
+.edu-list,
+.cred-list,
+.cert-list {
+  display: flex;
+  flex-direction: column;
+  border-top: 1px solid var(--color-border-hairline);
+}
+
+.edu-item,
+.cred-row,
+.cert-item {
+  padding: 18px 0;
+  border-bottom: 1px solid var(--color-border-hairline);
+}
+
+.edu-head,
+.cred-row-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: var(--spacing-16);
+}
+
+.edu-sub {
+  font-family: var(--font-sans);
+  font-size: 14px;
+  color: #4a4a4a;
+  margin-top: 4px;
+}
+
+.edu-metric {
+  display: inline-block;
+  margin-top: 8px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: var(--font-weight-medium);
+  color: var(--color-ink);
+  background-color: var(--color-paper-gray);
+  padding: 3px 10px;
+  border-radius: var(--radius-buttons);
+}
+
+.cred-badge {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: var(--font-weight-medium);
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  color: var(--color-ink);
+  background-color: var(--color-paper-gray);
+  padding: 4px 10px;
+  border-radius: var(--radius-buttons);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.cred-row p {
+  font-family: var(--font-sans);
+  font-size: 14px;
+  line-height: 1.6;
+  color: #4a4a4a;
+  margin-top: 6px;
+}
+
+.cert-issuer {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.7px;
+  color: var(--color-quiet-gray);
+  margin-bottom: 4px;
+}
+
 /* ═══════════════════════ ABOUT SECTION ═══════════════════════ */
 .about-grid {
   display: grid;
@@ -1376,6 +1543,11 @@ canvas#grid-canvas {
   }
 
   .about-grid {
+    grid-template-columns: 1fr;
+    gap: var(--spacing-48);
+  }
+
+  .credentials-layout {
     grid-template-columns: 1fr;
     gap: var(--spacing-48);
   }
